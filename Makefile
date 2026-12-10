@@ -1,5 +1,5 @@
 CC=cc
-LDLIBS=
+LDLIBS=-ldl -lpthread
 CFLAGS=-Wall -g3 -march=native
 TARGET=blfs
 SRC=$(wildcard src/*.c)
